@@ -1,0 +1,21 @@
+# Web Framework & Server
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+
+# Music Theory & MusicXML Processing
+music21==9.3.0
+
+# Rendering (MusicXML -> SVG)
+verovio==6.4.1
+
+# Image / PDF
+numpy==1.26.4
+Pillow==11.0.0
+pymupdf==1.26.5
+
+# macOS Vision (코드 기호 문자 인식)
+pyobjc-framework-Vision==13.1
+
+# 테스트
+httpx
